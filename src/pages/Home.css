@@ -161,38 +161,6 @@
   gap: 28px;
 }
 
-/* Sandbar */
-.sandbar {
-  display: flex;
-  flex-wrap: wrap;
-  background: var(--navy);
-  color: #ffffff;
-}
-
-.sandbar-photo {
-  position: relative;
-  flex: 1 1 560px;
-  min-height: 600px;
-  overflow: hidden;
-}
-
-.sandbar-copy {
-  flex: 1 1 440px;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 24px;
-  padding: clamp(48px, 7vw, 110px) clamp(24px, 5vw, 80px);
-}
-
-.sandbar-copy p:last-child {
-  max-width: 480px;
-  font-size: 17px;
-  line-height: 1.65;
-  color: #c3d1d7;
-}
-
 /* Story */
 .story {
   display: flex;
@@ -321,9 +289,6 @@
     padding: 80px var(--gutter);
   }
 
-  .sandbar-photo {
-    min-height: 360px;
-  }
 
   .story-badge {
     left: 12px;

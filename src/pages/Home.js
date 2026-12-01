@@ -122,30 +122,6 @@ function Home() {
         </div>
       </section>
 
-      {/* SANDBAR */}
-      <section className="sandbar" id="sandbar">
-        <div className="sandbar-photo">
-          <Photo
-            name="sandbar"
-            small
-            className="cover-img"
-            alt="Three tritoons anchored in shallow, crystal-clear water on the Torch Lake sandbar"
-          />
-        </div>
-        <div className="sandbar-copy">
-          <p className="eyebrow eyebrow--gold">The sandbar</p>
-          <h2 className="display display--lg">
-            The Caribbean
-            <br />
-            of the North.
-          </h2>
-          <p>
-            Take the boat out to the Torch Lake sandbar, drop anchor in clear turquoise water,
-            and spend the day floating, swimming and hanging out.
-          </p>
-        </div>
-      </section>
-
       {/* STORY */}
       <section className="section" id="story">
         <div className="container-wide story">
