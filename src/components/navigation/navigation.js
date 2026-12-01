@@ -17,7 +17,6 @@ const Navigation = () => {
 
   const links = [
     { label: "Fleet", to: "/#fleet" },
-    { label: "The Sandbar", to: "/#sandbar" },
     { label: "Our Story", to: "/#story" },
     { label: "FAQ", to: "/faq" },
     // Contact scrolls to the footer on whichever page you're on.
