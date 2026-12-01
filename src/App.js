@@ -1,7 +1,7 @@
 // App.js
 
 import React from "react";
-import { BrowserRouter as Router, Navigate, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import "./App.css";
 import Home from "./pages/Home";
 import Contact from "./pages/Contact";
@@ -9,10 +9,13 @@ import Faq from "./pages/Faq";
 import Contract from "./pages/Contract";
 import Navigation from "./components/navigation/navigation";
 import Footer from "./components/footer/footer";
+import PageMeta from "./components/pageMeta/pageMeta";
 
-function App() {
+// The pages without a router, so the build can also render them to HTML.
+export function AppContent() {
   return (
-    <Router>
+    <>
+      <PageMeta />
       <Routes>
         <Route path="/" element={<Navigation />}>
           <Route index element={<Home />} />
@@ -26,7 +29,15 @@ function App() {
         </Route>
       </Routes>
       <Footer />
-    </Router>
+    </>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppContent />
+    </BrowserRouter>
   );
 }
 
