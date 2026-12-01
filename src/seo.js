@@ -11,7 +11,7 @@ export const pages = {
   "/faq": {
     title: "Torch Lake boat rental FAQ | BoatTorch",
     description:
-      "Answers about renting a tritoon on Torch Lake: booking, cancellations, licenses, pick-up times, gas, pets and tubing.",
+      "Answers about renting a tritoon on Torch Lake: our May to September season, booking, cancellations, licenses, pick-up times, gas, pets and tubing.",
   },
   "/contact": {
     title: "Contact BoatTorch | Torch Lake tritoon rentals",

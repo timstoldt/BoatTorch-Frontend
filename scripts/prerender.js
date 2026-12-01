@@ -72,7 +72,7 @@ async function main() {
     name: "BoatTorch",
     legalName: "BoatTorch, LLC",
     description:
-      "Family owned tritoon boat rentals on Torch Lake in Rapid City, Michigan. Delivery available on multi-day rentals.",
+      "Family owned tritoon boat rentals on Torch Lake in Rapid City, Michigan. Open seasonally, typically May through September. Delivery available on multi-day rentals.",
     url: `${siteUrl}/`,
     logo: `${siteUrl}/img/logo-192.png`,
     image: `${siteUrl}/img/hero-1200.jpg`,
