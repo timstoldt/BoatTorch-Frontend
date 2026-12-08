@@ -2,6 +2,7 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
+import { RxChevronDown } from "react-icons/rx";
 import "./Home.css";
 import Photo from "../components/photo/photo";
 import BookButton from "../components/bookButton/bookButton";
@@ -74,31 +75,18 @@ function Home() {
         <div className="hero-shade" aria-hidden="true" />
         <div className="hero-content">
           <div className="hero-copy">
-            <p className="eyebrow eyebrow--gold hero-eyebrow">Torch Lake · Northern Michigan</p>
-            <h1 className="display display--xl">
-              Torch Lake,
-              <br />
-              your way.
-            </h1>
-            <p className="hero-sub">Premium tritoon rentals on beautiful Torch Lake.</p>
-            <div className="hero-actions">
-              <BookButton size="lg">Book your day</BookButton>
-              <Link className="pill pill--outline pill--lg" to="/#fleet">
-                See the fleet
-              </Link>
-            </div>
-          </div>
-          <div className="hero-price">
-            <span className="hero-price-label">Starting at</span>
-            <span className="hero-price-value">
-              $300<span> / day</span>
-            </span>
+            <p className="hero-eyebrow">Rapid City, Michigan</p>
+            <h1 className="hero-title">Torch Lake, your way.</h1>
+            <BookButton size="lg">Book your boat</BookButton>
           </div>
         </div>
+        <Link className="hero-scroll" to="/#perks" aria-label="Scroll down">
+          <RxChevronDown aria-hidden="true" />
+        </Link>
       </section>
 
       {/* PERKS */}
-      <section className="perks" aria-label="Why BoatTorch">
+      <section className="perks" id="perks" aria-label="Why BoatTorch">
         <div className="container-wide perks-grid">
           {perks.map((perk) => (
             <div className="perk" key={perk.title}>
@@ -131,30 +119,6 @@ function Home() {
               <BoatCard boat={boat} key={boat.name} />
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* SANDBAR */}
-      <section className="sandbar" id="sandbar">
-        <div className="sandbar-photo">
-          <Photo
-            name="sandbar"
-            small
-            className="cover-img"
-            alt="Three tritoons anchored in shallow, crystal-clear water on the Torch Lake sandbar"
-          />
-        </div>
-        <div className="sandbar-copy">
-          <p className="eyebrow eyebrow--gold">The sandbar</p>
-          <h2 className="display display--lg">
-            The Caribbean
-            <br />
-            of the North.
-          </h2>
-          <p>
-            Take the boat out to the Torch Lake sandbar, drop anchor in clear turquoise water,
-            and spend the day floating, swimming and hanging out.
-          </p>
         </div>
       </section>
 
